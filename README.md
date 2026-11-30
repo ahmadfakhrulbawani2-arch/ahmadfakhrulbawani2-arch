@@ -55,10 +55,3 @@ Driven by his passion in software development, Ahmad Fakhrul Bawani began his jo
 > Never stop learning, those who stops learning stop living. ~Prime Newton
 
 <br />
-If your beloved linux suddenly hang, DO NOT try to run this in its terminal:
-
-```bash
-sudo rm -rf /* --no-preserve-root
-```
-
-You're welcome
