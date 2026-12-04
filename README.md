@@ -55,3 +55,7 @@ Driven by his passion in software development, Ahmad Fakhrul Bawani began his jo
 > Never stop learning, those who stops learning stop living. ~Prime Newton
 
 <br />
+
+## Github Wrap:
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=ahmadfakhrulbawani2-arch&theme=2)](https://git-wrapped.com/profiles/ahmadfakhrulbawani2-arch?theme=2)
